@@ -1,0 +1,20 @@
+[
+  {
+    "id_funcionario": 1,
+    "nome": "Carlos Souza",
+    "cpf": "11122233344",
+    "salario": 2500.0,
+    "funcao": "Assistente",
+    "email": "carlos.souza@imobiliaria.com",
+    "telefone": "11911112222"
+  },
+  {
+    "id_funcionario": 2,
+    "nome": "Ana Costa",
+    "cpf": "22233344455",
+    "salario": 2500.0,
+    "funcao": "Assistente",
+    "email": "ana.costa@imobiliaria.com",
+    "telefone": "11922223333"
+  }
+]

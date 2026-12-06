@@ -1,0 +1,52 @@
+[
+  {
+    "prazo_venda": "2026-12-31",
+    "observacao": "Preferencia por venda rápida",
+    "id_cliente": 10
+  },
+  {
+    "prazo_venda": "2027-06-30",
+    "observacao": "Imóvel herdado",
+    "id_cliente": 11
+  },
+  {
+    "prazo_venda": "2026-09-15",
+    "observacao": "Não aceita permuta",
+    "id_cliente": 12
+  },
+  {
+    "prazo_venda": "2026-10-01",
+    "observacao": "Valor negociável",
+    "id_cliente": 13
+  },
+  {
+    "prazo_venda": "2026-11-20",
+    "observacao": "Documentação em ordem",
+    "id_cliente": 14
+  },
+  {
+    "prazo_venda": "2027-02-28",
+    "observacao": "Desocupado",
+    "id_cliente": 15
+  },
+  {
+    "prazo_venda": "2026-08-01",
+    "observacao": "Aceita financiamento",
+    "id_cliente": 16
+  },
+  {
+    "prazo_venda": "2026-12-01",
+    "observacao": "Mobiliado",
+    "id_cliente": 17
+  },
+  {
+    "prazo_venda": "2026-10-10",
+    "observacao": "Precisa de reforma",
+    "id_cliente": 18
+  },
+  {
+    "prazo_venda": "2027-01-15",
+    "observacao": "Único dono",
+    "id_cliente": 19
+  }
+]

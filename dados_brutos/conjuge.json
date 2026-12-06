@@ -1,0 +1,46 @@
+[
+  {
+    "cpf": "99988877711",
+    "nome": "Marcos Silva",
+    "regime_bens": "Comunhão Parcial",
+    "data_nascimento": "1993-05-12",
+    "url_comprovante_uniao": "http://doc/uniao1.pdf",
+    "data_casamento": "2017-05-10",
+    "casamento_ativo": "sim",
+    "data_fim_casamento": null,
+    "id_cliente": 1
+  },
+  {
+    "cpf": "99988877722",
+    "nome": "Fernanda Santos",
+    "regime_bens": "Comunhão Universal",
+    "data_nascimento": "1994-07-22",
+    "url_comprovante_uniao": "http://doc/uniao2.pdf",
+    "data_casamento": "2015-10-01",
+    "casamento_ativo": "nao",
+    "data_fim_casamento": "2022-02-28",
+    "id_cliente": 2
+  },
+  {
+    "cpf": "99988877733",
+    "nome": "Maria Pereira",
+    "regime_bens": "Comunhão Parcial",
+    "data_nascimento": "1977-02-14",
+    "url_comprovante_uniao": "http://doc/uniao3.pdf",
+    "data_casamento": "2025-05-27",
+    "casamento_ativo": "sim",
+    "data_fim_casamento": null,
+    "id_cliente": 10
+  },
+  {
+    "cpf": "99988877744",
+    "nome": "Ricardo Oliveira",
+    "regime_bens": "Separação Total",
+    "data_nascimento": "1979-11-05",
+    "url_comprovante_uniao": "http://doc/uniao4.pdf",
+    "data_casamento": "2026-06-06",
+    "casamento_ativo": "sim",
+    "data_fim_casamento": null,
+    "id_cliente": 11
+  }
+]

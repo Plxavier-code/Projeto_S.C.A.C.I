@@ -1,0 +1,67 @@
+[
+  {
+    "id_corretor": 1,
+    "id_venda": 1,
+    "comissao_corretor": 19500.0
+  },
+  {
+    "id_corretor": 1,
+    "id_venda": 4,
+    "comissao_corretor": 24000.0
+  },
+  {
+    "id_corretor": 1,
+    "id_venda": 7,
+    "comissao_corretor": 21000.0
+  },
+  {
+    "id_corretor": 1,
+    "id_venda": 8,
+    "comissao_corretor": 30000.0
+  },
+  {
+    "id_corretor": 1,
+    "id_venda": 12,
+    "comissao_corretor": 14400.0
+  },
+  {
+    "id_corretor": 2,
+    "id_venda": 1,
+    "comissao_corretor": 19500.0
+  },
+  {
+    "id_corretor": 2,
+    "id_venda": 2,
+    "comissao_corretor": 18000.0
+  },
+  {
+    "id_corretor": 2,
+    "id_venda": 5,
+    "comissao_corretor": 27000.0
+  },
+  {
+    "id_corretor": 2,
+    "id_venda": 9,
+    "comissao_corretor": 54000.0
+  },
+  {
+    "id_corretor": 2,
+    "id_venda": 12,
+    "comissao_corretor": 14400.0
+  },
+  {
+    "id_corretor": 3,
+    "id_venda": 3,
+    "comissao_corretor": 33000.0
+  },
+  {
+    "id_corretor": 3,
+    "id_venda": 6,
+    "comissao_corretor": 42000.0
+  },
+  {
+    "id_corretor": 3,
+    "id_venda": 11,
+    "comissao_corretor": 37200.0
+  }
+]

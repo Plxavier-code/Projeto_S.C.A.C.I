@@ -1,0 +1,22 @@
+[
+  {
+    "zona": "urbana",
+    "tipo_terreno": "loteamento",
+    "id_imovel": 2
+  },
+  {
+    "zona": "urbana",
+    "tipo_terreno": "loteamento",
+    "id_imovel": 4
+  },
+  {
+    "zona": "urbana",
+    "tipo_terreno": "rural",
+    "id_imovel": 7
+  },
+  {
+    "zona": "urbana",
+    "tipo_terreno": "loteamento",
+    "id_imovel": 10
+  }
+]

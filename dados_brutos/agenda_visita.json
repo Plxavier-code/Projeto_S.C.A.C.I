@@ -1,0 +1,47 @@
+[
+  {
+    "id_visita": 1,
+    "data_visita": "2026-06-10",
+    "horario_visita": "14:00:00",
+    "status_visita": "agendada",
+    "id_comprador": 1,
+    "id_imovel": 1,
+    "id_funcionario": 1
+  },
+  {
+    "id_visita": 2,
+    "data_visita": "2026-06-11",
+    "horario_visita": "10:30:00",
+    "status_visita": "agendada",
+    "id_comprador": 2,
+    "id_imovel": 3,
+    "id_funcionario": 1
+  },
+  {
+    "id_visita": 3,
+    "data_visita": "2026-06-12",
+    "horario_visita": "16:00:00",
+    "status_visita": "agendada",
+    "id_comprador": 3,
+    "id_imovel": 5,
+    "id_funcionario": 2
+  },
+  {
+    "id_visita": 4,
+    "data_visita": "2026-06-13",
+    "horario_visita": "09:00:00",
+    "status_visita": "agendada",
+    "id_comprador": 4,
+    "id_imovel": 2,
+    "id_funcionario": 2
+  },
+  {
+    "id_visita": 5,
+    "data_visita": "2026-06-14",
+    "horario_visita": "15:30:00",
+    "status_visita": "agendada",
+    "id_comprador": 5,
+    "id_imovel": 6,
+    "id_funcionario": 1
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "valor_iptu_anual": 1200.0,
+    "data_ultimo_iptu": "2026-02-10",
+    "valor_condominio": 450.0,
+    "id_imovel": 1
+  },
+  {
+    "valor_iptu_anual": 1100.0,
+    "data_ultimo_iptu": "2026-02-10",
+    "valor_condominio": 400.0,
+    "id_imovel": 3
+  },
+  {
+    "valor_iptu_anual": 1500.0,
+    "data_ultimo_iptu": "2026-03-01",
+    "valor_condominio": 0.0,
+    "id_imovel": 5
+  },
+  {
+    "valor_iptu_anual": 1800.0,
+    "data_ultimo_iptu": "2026-01-15",
+    "valor_condominio": 650.0,
+    "id_imovel": 6
+  },
+  {
+    "valor_iptu_anual": 1000.0,
+    "data_ultimo_iptu": "2026-02-15",
+    "valor_condominio": 380.0,
+    "id_imovel": 8
+  },
+  {
+    "valor_iptu_anual": 2500.0,
+    "data_ultimo_iptu": "2026-01-20",
+    "valor_condominio": 0.0,
+    "id_imovel": 9
+  },
+  {
+    "valor_iptu_anual": 1400.0,
+    "data_ultimo_iptu": "2026-02-28",
+    "valor_condominio": 500.0,
+    "id_imovel": 11
+  },
+  {
+    "valor_iptu_anual": 1150.0,
+    "data_ultimo_iptu": "2026-03-05",
+    "valor_condominio": 420.0,
+    "id_imovel": 12
+  }
+]

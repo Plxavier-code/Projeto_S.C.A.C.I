@@ -1,0 +1,53 @@
+[
+  {
+    "id_corretor": 1,
+    "tipo": "interno",
+    "creci_corretor": "CRECI12345",
+    "nome": "Kleber Vieira Lima",
+    "cpf_cnpj": "33344455566",
+    "data_nascimento": "1985-05-20",
+    "telefone": "11933334444",
+    "email": "kleber.lima@imobiliaria.com",
+    "logradouro": "Av. Paulista",
+    "numero": "1000",
+    "bairro": "Bela Vista",
+    "complemento": "Apto 42",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "01310100"
+  },
+  {
+    "id_corretor": 2,
+    "tipo": "externo",
+    "creci_corretor": "CRECI54321",
+    "nome": "Marcos Rocha",
+    "cpf_cnpj": "44455566677",
+    "data_nascimento": "1990-11-12",
+    "telefone": "11944445555",
+    "email": "marcos.rocha@gmail.com",
+    "logradouro": "Rua Augusta",
+    "numero": "500",
+    "bairro": "Consolação",
+    "complemento": null,
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "01305000"
+  },
+  {
+    "id_corretor": 3,
+    "tipo": "externo",
+    "creci_corretor": "CRECI98765",
+    "nome": "Patricia Silva",
+    "cpf_cnpj": "55566677788",
+    "data_nascimento": "1988-03-15",
+    "telefone": "11955556666",
+    "email": "patricia.silva@gmail.com",
+    "logradouro": "Alameda Lorena",
+    "numero": "1200",
+    "bairro": "Jardins",
+    "complemento": "Bloco B",
+    "cidade": "São Paulo",
+    "uf": "SP",
+    "cep": "01424001"
+  }
+]

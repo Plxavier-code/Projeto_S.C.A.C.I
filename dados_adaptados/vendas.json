@@ -1,0 +1,317 @@
+[
+  {
+    "id_venda": 1,
+    "comissao_venda": 39000.0,
+    "data_proposta": "2024-05-01",
+    "valor_final": 650000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda1.pdf",
+    "data_escritura": "2024-05-20",
+    "data_entrega_chave": "2024-05-25",
+    "livro_folha_cartorio": "Livro 45, Fl 12",
+    "status_venda": "concluida",
+    "valor_entrada": 650000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Vendido rapidamente",
+    "data_assinatura_contrato": "2024-05-10",
+    "id_comprador": 1,
+    "id_proprietario": 10,
+    "id_imovel": 1,
+    "id_funcionario": 1,
+    "corretores": [
+      {
+        "id_corretor": 1,
+        "comissao_corretor": 19500.0
+      },
+      {
+        "id_corretor": 2,
+        "comissao_corretor": 19500.0
+      }
+    ]
+  },
+  {
+    "id_venda": 2,
+    "comissao_venda": 18000.0,
+    "data_proposta": "2024-08-10",
+    "valor_final": 300000.0,
+    "forma_pagamento": "prazo",
+    "url_contrato": "http://doc/venda2.pdf",
+    "data_escritura": "2024-09-01",
+    "data_entrega_chave": "2024-09-05",
+    "livro_folha_cartorio": "Livro 45, Fl 15",
+    "status_venda": "concluida",
+    "valor_entrada": 100000.0,
+    "saldo_devedor": 200000.0,
+    "observacoes": "Financiamento Caixa",
+    "data_assinatura_contrato": "2024-08-20",
+    "id_comprador": 2,
+    "id_proprietario": 10,
+    "id_imovel": 2,
+    "id_funcionario": 2,
+    "corretores": [
+      {
+        "id_corretor": 2,
+        "comissao_corretor": 18000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 3,
+    "comissao_venda": 33000.0,
+    "data_proposta": "2025-05-02",
+    "valor_final": 550000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda3.pdf",
+    "data_escritura": "2025-05-22",
+    "data_entrega_chave": "2025-05-22",
+    "livro_folha_cartorio": "Livro 46, Fl 01",
+    "status_venda": "concluida",
+    "valor_entrada": 550000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Sem pendências",
+    "data_assinatura_contrato": "2025-05-12",
+    "id_comprador": 3,
+    "id_proprietario": 11,
+    "id_imovel": 3,
+    "id_funcionario": 1,
+    "corretores": [
+      {
+        "id_corretor": 3,
+        "comissao_corretor": 33000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 4,
+    "comissao_venda": 24000.0,
+    "data_proposta": "2025-05-15",
+    "valor_final": 400000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda4.pdf",
+    "data_escritura": "2025-05-30",
+    "data_entrega_chave": "2025-06-02",
+    "livro_folha_cartorio": "Livro 46, Fl 05",
+    "status_venda": "concluida",
+    "valor_entrada": 400000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Mês de Maio bombando",
+    "data_assinatura_contrato": "2025-05-20",
+    "id_comprador": 4,
+    "id_proprietario": 11,
+    "id_imovel": 4,
+    "id_funcionario": 2,
+    "corretores": [
+      {
+        "id_corretor": 1,
+        "comissao_corretor": 24000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 5,
+    "comissao_venda": 27000.0,
+    "data_proposta": "2025-05-18",
+    "valor_final": 450000.0,
+    "forma_pagamento": "prazo",
+    "url_contrato": "http://doc/venda5.pdf",
+    "data_escritura": "2025-06-10",
+    "data_entrega_chave": "2025-06-15",
+    "livro_folha_cartorio": "Livro 46, Fl 10",
+    "status_venda": "concluida",
+    "valor_entrada": 150000.0,
+    "saldo_devedor": 300000.0,
+    "observacoes": "Outra em Maio",
+    "data_assinatura_contrato": "2025-05-25",
+    "id_comprador": 5,
+    "id_proprietario": 12,
+    "id_imovel": 5,
+    "id_funcionario": 1,
+    "corretores": [
+      {
+        "id_corretor": 2,
+        "comissao_corretor": 27000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 6,
+    "comissao_venda": 42000.0,
+    "data_proposta": "2025-09-05",
+    "valor_final": 700000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda6.pdf",
+    "data_escritura": "2025-09-25",
+    "data_entrega_chave": "2025-09-30",
+    "livro_folha_cartorio": "Livro 46, Fl 20",
+    "status_venda": "concluida",
+    "valor_entrada": 700000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Duplex alto m²",
+    "data_assinatura_contrato": "2025-09-15",
+    "id_comprador": 6,
+    "id_proprietario": 13,
+    "id_imovel": 6,
+    "id_funcionario": 2,
+    "corretores": [
+      {
+        "id_corretor": 3,
+        "comissao_corretor": 42000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 7,
+    "comissao_venda": 21000.0,
+    "data_proposta": "2025-11-12",
+    "valor_final": 350000.0,
+    "forma_pagamento": "prazo",
+    "url_contrato": "http://doc/venda7.pdf",
+    "data_escritura": "2025-12-01",
+    "data_entrega_chave": "2025-12-05",
+    "livro_folha_cartorio": "Livro 47, Fl 02",
+    "status_venda": "concluida",
+    "valor_entrada": 200000.0,
+    "saldo_devedor": 150000.0,
+    "observacoes": "Direto com proprietário",
+    "data_assinatura_contrato": "2025-11-20",
+    "id_comprador": 7,
+    "id_proprietario": 14,
+    "id_imovel": 7,
+    "id_funcionario": 1,
+    "corretores": [
+      {
+        "id_corretor": 1,
+        "comissao_corretor": 21000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 8,
+    "comissao_venda": 30000.0,
+    "data_proposta": "2026-01-10",
+    "valor_final": 500000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda8.pdf",
+    "data_escritura": "2026-01-25",
+    "data_entrega_chave": "2026-01-30",
+    "livro_folha_cartorio": "Livro 48, Fl 01",
+    "status_venda": "concluida",
+    "valor_entrada": 500000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Iniciando o ano",
+    "data_assinatura_contrato": "2026-01-15",
+    "id_comprador": 8,
+    "id_proprietario": 15,
+    "id_imovel": 8,
+    "id_funcionario": 2,
+    "corretores": [
+      {
+        "id_corretor": 1,
+        "comissao_corretor": 30000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 9,
+    "comissao_venda": 54000.0,
+    "data_proposta": "2026-03-01",
+    "valor_final": 900000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda9.pdf",
+    "data_escritura": "2026-03-15",
+    "data_entrega_chave": "2026-03-20",
+    "livro_folha_cartorio": "Livro 48, Fl 15",
+    "status_venda": "concluida",
+    "valor_entrada": 900000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Casa luxo Jardins",
+    "data_assinatura_contrato": "2026-03-05",
+    "id_comprador": 9,
+    "id_proprietario": 16,
+    "id_imovel": 9,
+    "id_funcionario": 1,
+    "corretores": [
+      {
+        "id_corretor": 2,
+        "comissao_corretor": 54000.0
+      }
+    ]
+  },
+  {
+    "id_venda": 10,
+    "comissao_venda": 16800.0,
+    "data_proposta": "2026-04-10",
+    "valor_final": 280000.0,
+    "forma_pagamento": "prazo",
+    "url_contrato": "http://doc/venda10.pdf",
+    "data_escritura": null,
+    "data_entrega_chave": null,
+    "livro_folha_cartorio": null,
+    "status_venda": "andamento",
+    "valor_entrada": 50000.0,
+    "saldo_devedor": 230000.0,
+    "observacoes": "Aguardando banco",
+    "data_assinatura_contrato": "2026-04-15",
+    "id_comprador": 1,
+    "id_proprietario": 17,
+    "id_imovel": 10,
+    "id_funcionario": 2,
+    "corretores": []
+  },
+  {
+    "id_venda": 11,
+    "comissao_venda": 37200.0,
+    "data_proposta": "2026-05-02",
+    "valor_final": 620000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda11.pdf",
+    "data_escritura": "2026-05-20",
+    "data_entrega_chave": "2026-05-22",
+    "livro_folha_cartorio": "Livro 49, Fl 02",
+    "status_venda": "concluida",
+    "valor_entrada": 620000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Perto de Escolas",
+    "data_assinatura_contrato": "2026-05-10",
+    "id_comprador": 2,
+    "id_proprietario": 18,
+    "id_imovel": 11,
+    "id_funcionario": 1,
+    "corretores": [
+      {
+        "id_corretor": 3,
+        "comissao_corretor": 37200.0
+      }
+    ]
+  },
+  {
+    "id_venda": 12,
+    "comissao_venda": 28800.0,
+    "data_proposta": "2026-05-15",
+    "valor_final": 480000.0,
+    "forma_pagamento": "a_vista",
+    "url_contrato": "http://doc/venda12.pdf",
+    "data_escritura": "2026-06-01",
+    "data_entrega_chave": "2026-06-05",
+    "livro_folha_cartorio": "Livro 49, Fl 10",
+    "status_venda": "concluida",
+    "valor_entrada": 480000.0,
+    "saldo_devedor": 0.0,
+    "observacoes": "Apartamento Novo",
+    "data_assinatura_contrato": "2026-05-20",
+    "id_comprador": 3,
+    "id_proprietario": 19,
+    "id_imovel": 12,
+    "id_funcionario": 2,
+    "corretores": [
+      {
+        "id_corretor": 1,
+        "comissao_corretor": 14400.0
+      },
+      {
+        "id_corretor": 2,
+        "comissao_corretor": 14400.0
+      }
+    ]
+  }
+]
