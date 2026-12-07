@@ -46,8 +46,7 @@ INSERT INTO cliente (id_cliente, nome, cpf_cnpj, data_nascimento, telefone, emai
 -- 4. POVOAMENTO DA TABELA: comprador (9 compradores)
 -- ====================================================================
 INSERT INTO comprador (id_cliente, renda_mensal, profissao, forma_pagamento, tipo_imovel_desejado, faixa_valor_min, faixa_valor_max, prazo_compra, descricao_desejada, area_minima_desejada, localizacao_desejada, url_comprovante_renda) VALUES
-(1, 15000.00, 'Engenheiro', 'a_vista', 'casa_ape', 500000.00, 800000.00, '2026-12-31', 'Apartamento de 3 quartos', 90.00, 'Centro', 'http://doc/r
-enda1.pdf'),
+(1, 15000.00, 'Engenheiro', 'a_vista', 'casa_ape', 500000.00, 800000.00, '2026-12-31', 'Apartamento de 3 quartos', 90.00, 'Centro', 'http://doc/renda1.pdf'),
 (2, 12000.00, 'Advogado', 'prazo', 'casa_ape', 400000.00, 600000.00, '2026-10-31', 'Apartamento com varanda', 70.00, 'Centro', 'http://doc/renda2.pdf'),
 (3, 8000.00, 'Analista', 'prazo', 'casa_ape', 300000.00, 450000.00, '2027-01-01', 'Próximo ao metrô', 50.00, 'Jardins', 'http://doc/renda3.pdf'),
 (4, 25000.00, 'Médico', 'a_vista', 'terreno', 1000000.00, 2000000.00, '2026-08-30', 'Terreno em condomínio', 500.00, 'Jardins', 'http://doc/renda4.pdf'),
