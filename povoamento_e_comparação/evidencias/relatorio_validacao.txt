@@ -1,0 +1,418 @@
+
+=== Clientes ===
+[OK] documentos: 19
+[OK] MySQL 19 x MongoDB 19
+[OK] chave id_cliente preenchida
+[OK] chave id_cliente sem duplicatas
+[OK] obrigatório id_cliente: 0 documentos sem valor
+[OK] obrigatório nome: 0 documentos sem valor
+[OK] obrigatório cpf_cnpj: 0 documentos sem valor
+[OK] obrigatório data_nascimento: 0 documentos sem valor
+[OK] obrigatório telefone: 0 documentos sem valor
+[OK] obrigatório estado_civil: 0 documentos sem valor
+[OK] data data_nascimento: 0 valores que não são Date
+[OK] data comprador.prazo_compra: 0 valores que não são Date
+[OK] data proprietario.prazo_venda: 0 valores que não são Date
+[OK] data conjuges.data_nascimento: 0 valores que não são Date
+[OK] data conjuges.data_casamento: 0 valores que não são Date
+[OK] data conjuges.data_fim_casamento: 0 valores que não são Date
+[OK] decimal comprador.renda_mensal: 0 valores que não são Decimal128
+[OK] decimal comprador.faixa_valor_min: 0 valores que não são Decimal128
+[OK] decimal comprador.faixa_valor_max: 0 valores que não são Decimal128
+[OK] decimal comprador.area_minima_desejada: 0 valores que não são Decimal128
+[OK] embutido comprador: MySQL 9 x MongoDB 9
+[OK] embutido proprietario: MySQL 10 x MongoDB 10
+[OK] embutido conjuges: MySQL 4 x MongoDB 4
+Amostra:
+[
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74c85'),
+    id_cliente: 1,
+    nome: 'Alice Silva',
+    cpf_cnpj: '12345678901',
+    data_nascimento: ISODate('1995-01-10T00:00:00.000Z'),
+    telefone: '11977770001',
+    email: 'alice@email.com',
+    url_comprovante_residencia: 'http://doc/res1.pdf',
+    logradouro: 'Rua A',
+    numero: '1',
+    bairro: 'Centro',
+    complemento: null,
+    cidade: 'São Paulo',
+    uf: 'SP',
+    cep: '01000000',
+    estado_civil: 'casado',
+    comprador: {
+      renda_mensal: Decimal128('15000.00'),
+      profissao: 'Engenheiro',
+      forma_pagamento: 'a_vista',
+      tipo_imovel_desejado: 'casa_ape',
+      faixa_valor_min: Decimal128('500000.00'),
+      faixa_valor_max: Decimal128('800000.00'),
+      prazo_compra: ISODate('2026-12-31T00:00:00.000Z'),
+      descricao_desejada: 'Apartamento de 3 quartos',
+      area_minima_desejada: Decimal128('90.00'),
+      localizacao_desejada: 'Centro',
+      url_comprovante_renda: 'http://doc/renda1.pdf'
+    },
+    conjuges: [
+      {
+        cpf: '99988877711',
+        nome: 'Marcos Silva',
+        regime_bens: 'Comunhão Parcial',
+        data_nascimento: ISODate('1993-05-12T00:00:00.000Z'),
+        url_comprovante_uniao: 'http://doc/uniao1.pdf',
+        data_casamento: ISODate('2017-05-10T00:00:00.000Z'),
+        casamento_ativo: 'sim',
+        data_fim_casamento: null
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74c86'),
+    id_cliente: 2,
+    nome: 'Bruno Santos',
+    cpf_cnpj: '23456789012',
+    data_nascimento: ISODate('1992-02-15T00:00:00.000Z'),
+    telefone: '11977770002',
+    email: 'bruno@email.com',
+    url_comprovante_residencia: 'http://doc/res2.pdf',
+    logradouro: 'Rua B',
+    numero: '2',
+    bairro: 'Centro',
+    complemento: null,
+    cidade: 'São Paulo',
+    uf: 'SP',
+    cep: '01000000',
+    estado_civil: 'casado',
+    comprador: {
+      renda_mensal: Decimal128('12000.00'),
+      profissao: 'Advogado',
+      forma_pagamento: 'prazo',
+      tipo_imovel_desejado: 'casa_ape',
+      faixa_valor_min: Decimal128('400000.00'),
+      faixa_valor_max: Decimal128('600000.00'),
+      prazo_compra: ISODate('2026-10-31T00:00:00.000Z'),
+      descricao_desejada: 'Apartamento com varanda',
+      area_minima_desejada: Decimal128('70.00'),
+      localizacao_desejada: 'Centro',
+      url_comprovante_renda: 'http://doc/renda2.pdf'
+    },
+    conjuges: [
+      {
+        cpf: '99988877722',
+        nome: 'Fernanda Santos',
+        regime_bens: 'Comunhão Universal',
+        data_nascimento: ISODate('1994-07-22T00:00:00.000Z'),
+        url_comprovante_uniao: 'http://doc/uniao2.pdf',
+        data_casamento: ISODate('2015-10-01T00:00:00.000Z'),
+        casamento_ativo: 'nao',
+        data_fim_casamento: ISODate('2022-02-28T00:00:00.000Z')
+      }
+    ]
+  }
+]
+
+=== Corretores ===
+[OK] documentos: 3
+[OK] MySQL 3 x MongoDB 3
+[OK] chave id_corretor preenchida
+[OK] chave id_corretor sem duplicatas
+[OK] obrigatório id_corretor: 0 documentos sem valor
+[OK] obrigatório tipo: 0 documentos sem valor
+[OK] obrigatório creci_corretor: 0 documentos sem valor
+[OK] obrigatório nome: 0 documentos sem valor
+[OK] obrigatório cpf_cnpj: 0 documentos sem valor
+[OK] obrigatório telefone: 0 documentos sem valor
+[OK] obrigatório email: 0 documentos sem valor
+[OK] data data_nascimento: 0 valores que não são Date
+Amostra:
+[
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74c98'),
+    id_corretor: 1,
+    tipo: 'interno',
+    creci_corretor: 'CRECI12345',
+    nome: 'Kleber Vieira Lima',
+    cpf_cnpj: '33344455566',
+    data_nascimento: ISODate('1985-05-20T00:00:00.000Z'),
+    telefone: '11933334444',
+    email: 'kleber.lima@imobiliaria.com',
+    logradouro: 'Av. Paulista',
+    numero: '1000',
+    bairro: 'Bela Vista',
+    complemento: 'Apto 42',
+    cidade: 'São Paulo',
+    uf: 'SP',
+    cep: '01310100'
+  },
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74c99'),
+    id_corretor: 2,
+    tipo: 'externo',
+    creci_corretor: 'CRECI54321',
+    nome: 'Marcos Rocha',
+    cpf_cnpj: '44455566677',
+    data_nascimento: ISODate('1990-11-12T00:00:00.000Z'),
+    telefone: '11944445555',
+    email: 'marcos.rocha@gmail.com',
+    logradouro: 'Rua Augusta',
+    numero: '500',
+    bairro: 'Consolação',
+    complemento: null,
+    cidade: 'São Paulo',
+    uf: 'SP',
+    cep: '01305000'
+  }
+]
+
+=== Imoveis ===
+[OK] documentos: 12
+[OK] MySQL 12 x MongoDB 12
+[OK] chave id_imovel preenchida
+[OK] chave id_imovel sem duplicatas
+[OK] obrigatório id_imovel: 0 documentos sem valor
+[OK] obrigatório matricula_imovel: 0 documentos sem valor
+[OK] obrigatório valor_venda: 0 documentos sem valor
+[OK] obrigatório bairro: 0 documentos sem valor
+[OK] obrigatório tipo_imovel: 0 documentos sem valor
+[OK] obrigatório id_proprietario: 0 documentos sem valor
+[OK] data data_disponibilidade: 0 valores que não são Date
+[OK] data detalhes_tipo.data_ultimo_iptu: 0 valores que não são Date
+[OK] decimal valor_venda: 0 valores que não são Decimal128
+[OK] decimal valor_minimo_venda: 0 valores que não são Decimal128
+[OK] decimal area_total: 0 valores que não são Decimal128
+[OK] decimal cotacao_imovel: 0 valores que não são Decimal128
+[OK] decimal detalhes_tipo.valor_iptu_anual: 0 valores que não são Decimal128
+[OK] decimal detalhes_tipo.valor_condominio: 0 valores que não são Decimal128
+[OK] embutido detalhes_tipo.zona: MySQL 4 x MongoDB 4
+[OK] embutido detalhes_tipo.valor_iptu_anual: MySQL 8 x MongoDB 8
+[OK] referência id_proprietario -> Clientes.id_cliente: 0 órfãs
+Amostra:
+[
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74c9b'),
+    id_imovel: 1,
+    matricula_imovel: 'MAT101',
+    situacao_legal: 'Regular',
+    url_comprovante_posse: 'http://doc/posse1.pdf',
+    url_certidao_matricula: 'http://doc/mat1.pdf',
+    data_disponibilidade: ISODate('2024-01-01T00:00:00.000Z'),
+    valor_venda: Decimal128('650000.00'),
+    valor_minimo_venda: Decimal128('600000.00'),
+    observacao: 'Chaves na imobiliária',
+    area_total: Decimal128('120.00'),
+    descricao_imovel: 'Apartamento amplo',
+    cotacao_imovel: Decimal128('630000.00'),
+    inscricao_iptu: 'IPTU001',
+    logradouro: 'Rua das Flores',
+    numero: '10',
+    bairro: 'Centro',
+    complemento: 'Apto 11',
+    cidade: 'Vitória da Conquista',
+    uf: 'BA',
+    cep: '45000000',
+    tipo_imovel: 'casa_ape',
+    id_proprietario: 10,
+    detalhes_tipo: {
+      valor_iptu_anual: Decimal128('1200.00'),
+      data_ultimo_iptu: ISODate('2026-02-10T00:00:00.000Z'),
+      valor_condominio: Decimal128('450.00')
+    }
+  },
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74c9c'),
+    id_imovel: 2,
+    matricula_imovel: 'MAT102',
+    situacao_legal: 'Irregular',
+    url_comprovante_posse: 'http://doc/posse2.pdf',
+    url_certidao_matricula: 'http://doc/mat2.pdf',
+    data_disponibilidade: ISODate('2024-02-01T00:00:00.000Z'),
+    valor_venda: Decimal128('300000.00'),
+    valor_minimo_venda: Decimal128('280000.00'),
+    observacao: 'Inventário pendente',
+    area_total: Decimal128('250.00'),
+    descricao_imovel: 'Lote residencial',
+    cotacao_imovel: Decimal128('290000.00'),
+    inscricao_iptu: 'IPTU002',
+    logradouro: 'Av Principal',
+    numero: 'S/N',
+    bairro: 'Industrial',
+    complemento: null,
+    cidade: 'Vitória da Conquista',
+    uf: 'BA',
+    cep: '45000000',
+    tipo_imovel: 'terreno',
+    id_proprietario: 10,
+    detalhes_tipo: {
+      zona: 'urbana',
+      tipo_terreno: 'loteamento'
+    }
+  }
+]
+
+=== Vendas ===
+[OK] documentos: 12
+[OK] MySQL 12 x MongoDB 12
+[OK] chave id_venda preenchida
+[OK] chave id_venda sem duplicatas
+[OK] obrigatório id_venda: 0 documentos sem valor
+[OK] obrigatório id_comprador: 0 documentos sem valor
+[OK] obrigatório id_proprietario: 0 documentos sem valor
+[OK] obrigatório id_imovel: 0 documentos sem valor
+[OK] obrigatório id_funcionario: 0 documentos sem valor
+[OK] data data_proposta: 0 valores que não são Date
+[OK] data data_escritura: 0 valores que não são Date
+[OK] data data_entrega_chave: 0 valores que não são Date
+[OK] data data_assinatura_contrato: 0 valores que não são Date
+[OK] decimal comissao_venda: 0 valores que não são Decimal128
+[OK] decimal valor_final: 0 valores que não são Decimal128
+[OK] decimal valor_entrada: 0 valores que não são Decimal128
+[OK] decimal saldo_devedor: 0 valores que não são Decimal128
+[OK] decimal corretores.comissao_corretor: 0 valores que não são Decimal128
+[OK] embutido corretores: MySQL 13 x MongoDB 13
+[OK] referência id_comprador -> Clientes.id_cliente: 0 órfãs
+[OK] referência id_proprietario -> Clientes.id_cliente: 0 órfãs
+[OK] referência id_imovel -> Imoveis.id_imovel: 0 órfãs
+[OK] referência id_funcionario -> Funcionarios.id_funcionario: 0 órfãs
+[OK] referência corretores.id_corretor -> Corretores.id_corretor: 0 órfãs
+[OK] soma valor_final: MySQL 6180000 x MongoDB 6180000
+[OK] soma comissao_venda: MySQL 370800 x MongoDB 370800
+[OK] soma corretores.comissao_corretor: MySQL 354000 x MongoDB 354000
+Amostra:
+[
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74ca7'),
+    id_venda: 1,
+    comissao_venda: Decimal128('39000.00'),
+    data_proposta: ISODate('2024-05-01T00:00:00.000Z'),
+    valor_final: Decimal128('650000.00'),
+    forma_pagamento: 'a_vista',
+    url_contrato: 'http://doc/venda1.pdf',
+    data_escritura: ISODate('2024-05-20T00:00:00.000Z'),
+    data_entrega_chave: ISODate('2024-05-25T00:00:00.000Z'),
+    livro_folha_cartorio: 'Livro 45, Fl 12',
+    status_venda: 'concluida',
+    valor_entrada: Decimal128('650000.00'),
+    saldo_devedor: Decimal128('0.00'),
+    observacoes: 'Vendido rapidamente',
+    data_assinatura_contrato: ISODate('2024-05-10T00:00:00.000Z'),
+    id_comprador: 1,
+    id_proprietario: 10,
+    id_imovel: 1,
+    id_funcionario: 1,
+    corretores: [
+      {
+        id_corretor: 1,
+        comissao_corretor: Decimal128('19500.00')
+      },
+      {
+        id_corretor: 2,
+        comissao_corretor: Decimal128('19500.00')
+      }
+    ]
+  },
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74ca8'),
+    id_venda: 2,
+    comissao_venda: Decimal128('18000.00'),
+    data_proposta: ISODate('2024-08-10T00:00:00.000Z'),
+    valor_final: Decimal128('300000.00'),
+    forma_pagamento: 'prazo',
+    url_contrato: 'http://doc/venda2.pdf',
+    data_escritura: ISODate('2024-09-01T00:00:00.000Z'),
+    data_entrega_chave: ISODate('2024-09-05T00:00:00.000Z'),
+    livro_folha_cartorio: 'Livro 45, Fl 15',
+    status_venda: 'concluida',
+    valor_entrada: Decimal128('100000.00'),
+    saldo_devedor: Decimal128('200000.00'),
+    observacoes: 'Financiamento Caixa',
+    data_assinatura_contrato: ISODate('2024-08-20T00:00:00.000Z'),
+    id_comprador: 2,
+    id_proprietario: 10,
+    id_imovel: 2,
+    id_funcionario: 2,
+    corretores: [
+      {
+        id_corretor: 2,
+        comissao_corretor: Decimal128('18000.00')
+      }
+    ]
+  }
+]
+
+=== Funcionarios ===
+[OK] documentos: 2
+[OK] MySQL 2 x MongoDB 2
+[OK] chave id_funcionario preenchida
+[OK] chave id_funcionario sem duplicatas
+[OK] obrigatório id_funcionario: 0 documentos sem valor
+[OK] obrigatório nome: 0 documentos sem valor
+[OK] obrigatório cpf: 0 documentos sem valor
+[OK] obrigatório salario: 0 documentos sem valor
+[OK] obrigatório email: 0 documentos sem valor
+[OK] obrigatório telefone: 0 documentos sem valor
+[OK] decimal salario: 0 valores que não são Decimal128
+[OK] soma salario: MySQL 5000 x MongoDB 5000
+Amostra:
+[
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74cb3'),
+    id_funcionario: 1,
+    nome: 'Carlos Souza',
+    cpf: '11122233344',
+    salario: Decimal128('2500.00'),
+    funcao: 'Assistente',
+    email: 'carlos.souza@imobiliaria.com',
+    telefone: '11911112222'
+  },
+  {
+    _id: ObjectId('6b14b393e2c079d6ece74cb4'),
+    id_funcionario: 2,
+    nome: 'Ana Costa',
+    cpf: '22233344455',
+    salario: Decimal128('2500.00'),
+    funcao: 'Assistente',
+    email: 'ana.costa@imobiliaria.com',
+    telefone: '11922223333'
+  }
+]
+
+=== Agenda_Visitas ===
+[OK] documentos: 5
+[OK] MySQL 5 x MongoDB 5
+[OK] chave id_visita preenchida
+[OK] chave id_visita sem duplicatas
+[OK] obrigatório id_visita: 0 documentos sem valor
+[OK] obrigatório data_visita: 0 documentos sem valor
+[OK] obrigatório horario_visita: 0 documentos sem valor
+[OK] obrigatório status_visita: 0 documentos sem valor
+[OK] data data_visita: 0 valores que não são Date
+[OK] referência id_comprador -> Clientes.id_cliente: 0 órfãs
+[OK] referência id_imovel -> Imoveis.id_imovel: 0 órfãs
+[OK] referência id_funcionario -> Funcionarios.id_funcionario: 0 órfãs
+Amostra:
+[
+  {
+    _id: ObjectId('6b14b394e2c079d6ece74cb5'),
+    id_visita: 1,
+    data_visita: ISODate('2026-06-10T00:00:00.000Z'),
+    horario_visita: '14:00:00',
+    status_visita: 'agendada',
+    id_comprador: 1,
+    id_imovel: 1,
+    id_funcionario: 1
+  },
+  {
+    _id: ObjectId('6b14b394e2c079d6ece74cb6'),
+    id_visita: 2,
+    data_visita: ISODate('2026-06-11T00:00:00.000Z'),
+    horario_visita: '10:30:00',
+    status_visita: 'agendada',
+    id_comprador: 2,
+    id_imovel: 3,
+    id_funcionario: 1
+  }
+]
+
+Total de falhas: 0
